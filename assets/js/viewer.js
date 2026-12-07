@@ -46,6 +46,7 @@
     "align-items:center;justify-content:center;padding:0;border:none;border-radius:50%;",
     "background:rgba(255,255,255,.08);color:#9a9a9a;cursor:pointer;transition:background .15s,color .15s}",
     ".pv-close:focus{outline:none}",
+    ".pv-save{right:72px}",
     ".pv-close:focus-visible{outline:2px solid #fff;outline-offset:2px}",
     ".pv:focus{outline:none}",
     ".pv-close:hover{background:rgba(255,255,255,.16);color:#fff}",
@@ -58,7 +59,8 @@
     "padding:calc(env(safe-area-inset-top) + 76px) 20px 24px;overflow-y:auto;background:#08090b}",
     ".pv-img{max-height:65vh}",
     ".pv-label{position:static;width:100%;max-height:none;overflow:visible}",
-    ".pv-close{top:calc(env(safe-area-inset-top) + 14px);right:20px;width:44px;height:44px}}"
+    ".pv-close{top:calc(env(safe-area-inset-top) + 14px);right:20px;width:44px;height:44px}",
+    ".pv-save{right:72px}}"
   ].join("");
 
   function el(tag, cls, text) {
@@ -124,6 +126,14 @@
     close.setAttribute("aria-label", "Close");
     close.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>';
     room.appendChild(close);
+
+    // Download, beside the close button: the file itself, under its own name.
+    var save = el("a", "pv-close pv-save");
+    save.href = big.src;
+    save.setAttribute("download", decodeURIComponent(big.src.split("/").pop().split("?")[0]));
+    save.setAttribute("aria-label", "Download");
+    save.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14" stroke-linejoin="round"/></svg>';
+    room.appendChild(save);
 
     var overflow = document.body.style.overflow;
     function shut() {

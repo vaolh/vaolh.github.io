@@ -24,7 +24,7 @@
  */
 (function () {
   var CSS = [
-    ".pv-zoom{cursor:zoom-in}",
+    ".pv-zoom{cursor:pointer}",
     ".pv-caption{margin:.5em 0 1.2em;font-size:.88em;line-height:1.5;color:var(--date-color,#666)}",
     ".pv-caption-title{display:block;color:var(--text,inherit);font-style:italic}",
     ".pv{position:fixed;inset:0;z-index:1000;display:flex;align-items:center;justify-content:center;",
@@ -45,6 +45,9 @@
     ".pv-close{position:absolute;top:24px;right:24px;width:40px;height:40px;display:flex;",
     "align-items:center;justify-content:center;padding:0;border:none;border-radius:50%;",
     "background:rgba(255,255,255,.08);color:#9a9a9a;cursor:pointer;transition:background .15s,color .15s}",
+    ".pv-close:focus{outline:none}",
+    ".pv-close:focus-visible{outline:2px solid #fff;outline-offset:2px}",
+    ".pv:focus{outline:none}",
     ".pv-close:hover{background:rgba(255,255,255,.16);color:#fff}",
     ".pv-close svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}",
     "@keyframes pv-in{from{opacity:0}to{opacity:1}}",
@@ -138,8 +141,9 @@
     });
     document.addEventListener("keydown", onKey);
     document.body.style.overflow = "hidden";
+    room.tabIndex = -1;
     document.body.appendChild(room);
-    close.focus();
+    room.focus();
   }
 
   function eligible(img) {

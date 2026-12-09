@@ -105,23 +105,9 @@ main {
 
 .directory li a:hover {
   color: var(--accent-secondary);
-  text-shadow: 0 0 15px var(--accent-glow);
 }
 
-.directory li a::before {
-  content: '';
-  position: absolute;
-  bottom: -2px;
-  left: 0;
-  width: 0;
-  height: 1px;
-  background: linear-gradient(90deg, var(--accent-primary), var(--accent-secondary));
-  transition: width 0.3s ease;
-}
 
-.directory li a:hover::before {
-  width: 100%;
-}
 
 .container {
   width: 100%;
@@ -157,23 +143,9 @@ a {
 
 a:hover {
   color: var(--accent-secondary);
-  text-shadow: 0 0 15px var(--accent-glow);
 }
 
-a::before {
-  content: '';
-  position: absolute;
-  bottom: -2px;
-  left: 0;
-  width: 0;
-  height: 1px;
-  background: linear-gradient(90deg, var(--accent-primary), var(--accent-secondary));
-  transition: width 0.3s ease;
-}
 
-a:hover::before {
-  width: 100%;
-}
 
 h1, h2, h3 {
   font-weight: 400;
@@ -282,7 +254,6 @@ span.date {
 
 .footnote-ref:hover {
     color: var(--accent-secondary);
-    text-shadow: 0 0 15px var(--accent-glow);
 }
 
 .footnotes {
@@ -319,7 +290,6 @@ span.date {
 
 .footnote-backref:hover {
     color: var(--accent-secondary);
-    text-shadow: 0 0 15px var(--accent-glow);
 }
 
 .video-grid {

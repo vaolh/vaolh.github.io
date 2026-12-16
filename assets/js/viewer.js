@@ -35,7 +35,7 @@
     ".pv-label{position:absolute;right:48px;bottom:48px;width:20rem;max-height:calc(100vh - 152px);",
     "overflow-y:auto;color:#f5f5f5;line-height:1.5;text-align:left}",
     ".pv-label p{margin:0}",
-    ".pv-artist{font-size:17px;font-weight:600}",
+    ".pv-artist{font-size:17px}",
     ".pv-title{font-size:17px}",
     ".pv-title cite{font-style:italic}",
     ".pv-text{margin-top:20px;font-size:14px;color:#d4d4d4;line-height:1.6}",

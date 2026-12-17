@@ -1,4 +1,4 @@
-// Essay pages: reading progress bar, and bibliography authors that jump to their citation.
+// Essay pages: reading progress bar, word count, and links between in-text citations and the bibliography.
 (function() {
   var bar = document.createElement('div');
   bar.id = 'progress';
@@ -29,7 +29,7 @@
   }
 
   document.addEventListener('click', function(e) {
-    var a = e.target.closest('.biblio a.au');
+    var a = e.target.closest('.biblio a.au, a.cited[href^="#"]');
     if (!a) return;
     var t = document.getElementById(a.getAttribute('href').slice(1));
     if (!t) return;

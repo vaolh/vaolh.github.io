@@ -1,0 +1,132 @@
+<html lang="en"><head>
+    <meta charset="utf-8">
+    
+    <link rel="icon" href="/assets/img/icons/favicon-16x16.png" type="image/png" sizes="16x16">
+    <link rel="icon" href="/assets/img/icons/favicon-32x32.png" type="image/png" sizes="32x32">    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#000000">
+    <link rel="stylesheet" href="/assets/css/darkstyle.css">
+    
+    <title>Victor Ortega</title>
+    <script>(function(){var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t)})()</script>
+    <script defer src="/assets/js/theme.js"></script>
+    <script defer src="/assets/js/essay.js"></script>
+    
+    <script>
+      MathJax = {
+        tex: {
+          inlineMath: [['$', '$'], ['\\(', '\\)']],
+          displayMath: [['$$', '$$'], ['\\[', '\\]']]
+        }
+      };
+    </script>
+    <script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js"></script>
+
+  </head>
+
+  <body>
+    <main>
+      <ul class="directory">
+        <li><a href="/index">Home</a></li>
+        <li><a href="/research">Research</a></li>
+        <li><a href="/teaching">Teaching</a></li>
+        <li><a href="/writing">Writing</a></li>
+        <li><a href="/assets/docs/cv.pdf">CV</a></li>
+        <li><a href="/about">About</a></li>
+        <li><button id="theme-toggle" aria-label="Toggle theme"><svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg><svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg></button></li>
+      </ul>
+      <div class="container">
+        <h2>Moral Algebra</h2>
+        <p class="meta"><span>December 3, 2025<span class="sep">·</span>1763 words</span><span class="langs"><span class="on">en</span><span class="sep">·</span><a href="/writing/moral-algebra-es.html" hreflang="es">es</a></span></p>
+
+        <p> Neutrality is ideology. However, one will often encounter in online discourse the claim that, among vying traditions of economic thought, it is only <i>mainstream</i> economics that is not ideological. The purpose of this essay is to attack this premise. Nowadays, this school of thought is so broad in scope that the denomination is frankly meaningless. Many critics will often focus on reproving theoretical assumptions that have long been revised and relaxed to exhaustion. Whatever the inclination of the critic may be, the average economist will respond highlighting this elaboration, gracing us with a formal definition and links to papers, and then themselves retaliate by doing the same mistake towards the <i>alternative</i>. Thus, everybody is debating historical spectres, while conversation and consideration have been lost to ambiguity.</p>
+
+        <p>Take, for example, a misleading divide in another discipline, continental and analytical philosophy. We have never seen a compelling argument as to why one would be superior than the other. Moreover, we rarely see an argument between participants that does not turn into refutation. This tension is equivalent between mainstream and heterodox economics. This is because neither side speaks the other's language <i>fluently</i>. It is only when both sides are able to communicate in whichever way that true dialogue can commence. I am not a sophist. Do not take this essay for refutation. That would be a category mistake. It is simply an argument, an invitation to discuss, an inqiuiry into clarifying and questioning presuppositions that hitherto appeared obscure. </p>
+
+        <h3>Rationality</h3>
+
+        <p><b>neutrality as ideological self-description. rationality as formal ordering, not psychological truth. many have relaxed rationality but the point still stands.</b> Our first stop is to define rationality.</p>
+
+        <div class="theorem-block">
+            <p><span class="theorem-head">Definition (Preference Relation).</span> Let $x, y \in X$ be any elements of a set of alternatives. A preference relation $\succsim$ is a binary relation that allows a comparison between $x$ and $y$.</p>
+        </div>
+
+        <p>We read the preference relation $x \succsim y$ as $x$ is at least as good as $y$ or,  $x$ is weakly preferred than $y$. Analogously, $y \succsim x$ is read as $y$ is at least as good as $x$.</p>
+
+        <div class="theorem-block">
+            <p><span class="theorem-head">Definition (Rationality).</span> We define any preference relation $\succsim$ as rational if it satisfies the following two properties</p>
+            <div class="axiom-list">
+                <div class="axiom-row"><span class="axiom-label">$\succsim_1$</span><span class="axiom-content">$\forall \: x,y \in X \Rightarrow x \succsim y \text{ or } y \succsim x$<span class="axiom-name">Completeness</span></span></div>
+                <div class="axiom-row"><span class="axiom-label">$\succsim_2$</span><span class="axiom-content">$\forall \: x,y,z \in X \Rightarrow \text{ if } x \succsim z \text{ and } z \succsim y \Rightarrow x \succsim y$<span class="axiom-name">Transitivity</span></span></div>
+            </div>
+        </div>
+
+        <h3>Arrow's Impossibility</h3>
+
+        <p>I will walk through <a href="https://link.springer.com/article/10.1007/s00199-012-0693-3">Yu (2012)</a>, who provides an excellent and concise proof of Arrow's Impossibility Theorem. </p>
+
+        <div class="theorem-block">
+            <p><span class="theorem-head">Theorem (Arrow).</span> Suppose $N$ individual agents numbered $1, 2, \cdots, N$ with rational and transitive preferences over $M \geqslant 3$ alternatives denoted as the set $A = \{a_1, a_2, \cdots, a_M\}$. We have an unrestricted set of <i>preference profiles</i> $\mathbb{P}$ with the ordered list $\vec{\succsim} = (\succsim_1, \cdots, \succsim_N) \in \mathbb{P}$. Let $\mathcal{P}$ be the set of all possible social preferences $\trianglerighteq$. Now, $\forall \: \vec{\succsim}$ a <i>social welfare function</i> $W: \mathbb{P} \rightarrow \mathcal{P}$ assigns rational and transitive social preferences $\trianglerighteq$ over $A$. Consider the following properties.
+              <div class="axiom-list">
+                <div class="axiom-row"><span class="axiom-label">$A_1$</span><span class="axiom-content"> If each  <span class="axiom-name">AIIA</span></span></div>
+                <div class="axiom-row"><span class="axiom-label">$A_2$</span><span class="axiom-content">   <span class="axiom-name">Unanimity</span></span></div>
+            </div>     </p>
+        </div>
+
+        <p>The SWF is a voting machine that gives a ranking for the whole of society. In this society there are $N$ people and $M$ options of voting. So for example consider voter $N=4$ and alternatives $a_1, a_2 \in A$. And here we can think of $a_1$ and $a_2$ as two choices, candidates, policies, etc. The notation here is $a_1 \succ_2 a_2$. For example, imagine voter John who is a Democrat in New York City and voted in the 2025 mayoral primary. Suppose John has the worse ideology and ranks the candidates Cuomo $\succsim_{\text{John}}$ Lander $\succsim_{\text{John}}$ Everyone Else $\succsim_{\text{John}}$ Mamdani. This is his own ranking. When everyone is considered the machine outputs Mamdani $\triangleright$ Cuomo $\triangleright$ Lander $\triangleright$ Others. This clarifies notation. Let us now prove the theorem. Suppose that $R$ is a SWF that satisfies $A_1$ and $A_2$. Let $\vec{\succsim}$ be fixed but arbitrary for which $\forall \: n \in \mathbb{N} \Rightarrow a_i \succsim_n a_j$. This means every single voter prefers $a_i$ to $a_j$. Because of property $A_1$ this means $a_1 \triangleright a_j$. Then imagine a <i>flipping</i> process where all voters switch from $a_i \succsim_n a_j$ to $a_j \succsim_n a_i$ so again by $A_1$ we have that $a_j \triangleright a_i$. Because of this flip it <i>has to be</i> that the machine switches $\triangleright$ after somebody's switch. We call this person $n_{ij}$ the ($i, j$)<i>-pivotal voter</i>. Because of $A_2$ no other $a_k$ alternative matters for this switch.  </p>
+
+        <p>
+        $$
+          \begin{array}{c|cccccc}
+          & 1 & \cdots & n_{ij}-1 & n_{ij} & n_{ij}+1 & \cdots & N \\ \hline
+          & a_j & \cdots & a_j & a_i & a_i & \cdots & a_i \\
+          \vec{\succsim}^{\prime} & a_k & \cdots & a_k &  &  & & \\
+          & a_i & \cdots & a_i & a_j & a_j & \cdots & a_j \\ 
+          & & & & a_k & a_k & \cdots & a_k \\ \hline
+          & \square & \cdots & \square & &  & &  \\
+          & \square a_j & \cdots & \square a_j & a_j & a_i & \cdots & a_i \\
+          \vec{\succsim}^{\prime \prime} & \square & \cdots & \square &  & \square  & \cdots & \square \\
+          & a_i & \cdots & a_i & a_i & \square a_j & \cdots & \square a_j \\
+          &  &  & & a_k & \square   & \cdots & \square  
+          \end{array}
+        $$
+
+        </p>
+
+        <p>Now look at the scenario above. We first have $\vec{\succsim}^{\prime}$ and three alternatives $a_i, a_j, a_k$. We are at the point before the <i>pivotal voter's</i> flip. This person's rankings are currently $a_i \vec{\succsim}^{\prime}_{n_{ij}} a_j \vec{\succsim}^{\prime}_{n_{ij}} a_k$. Because they are the pivotal voter we have that all voters before them prefer $a_i$ to $a_j \Rightarrow a_i \triangleright a_j$.  If you look at the table you will notice every single persona agrees $a_j \succsim a_k$ so the voting machine outputs $a_j \triangleright a_k$. Thus we have $a_i \triangleright a_j \triangleright a_k$, which matches the <i>pivotal voter's</i> preference. Now imagine $\vec{\succsim}^{\prime \prime}$ and we can represent possible $a_k$ rankings by $\square$. If you look at the table, every single voter that is not $n_{ij}$ can rank $a_k$ wherever they please in a way that does not change how they rank $a_i$ and $a_k$. The <i>pivotal voter</i> ha snow flipped and now ranks  $a_j \vec{\succsim}^{\prime \prime \prime}_{n_{ij}} a_i \vec{\succsim}^{\prime \prime}_{n_{ij}} a_k$. Since they are the point of the flip the machine now also flips to $a_j \trianglerighteq a_i$. Remember, nobody has changed how they compare $a_i$ and $a_k$. Because of property $A_2$ this means that we still carry $a_i \trianglerighteq a_k$ from ${\succsim}^{\prime} \Rightarrow$ $$\forall \: i \neq j \neq k \Rightarrow a_j \succsim_{n_{ij}} a_k \Longrightarrow a_j \trianglerighteq a_k$$ If we look at the squares we don´t know anything on how people rank $a_j$ and $a_k$. It could be that everybody has $a_k \succsim a_j$. But we have $a_j \triangleright a_k$ because of ONE person. This violates $A_3$.   </p>
+ 
+
+    <h3>Harsanyi</h3>
+
+    <p><b>Harsanyi proves one resolution is utilitarian</b>. So we have found that arrow implies aggregation presupposes moral commitments. Discussion of Harsanyi, harsanyi vs rawls, efficiency and aggregation imply utilitarian ontology. even shifting to rawls remains consequentialist. </p>
+
+    <h3>Second Welfare Theorem</h3>
+
+    <p> <b>welfare theorems embed moral algebra into markets.</b> Discussion on Second Welfare, pareto efficient allocations can be achived through markets after redistribution .It is well-known that, given a closed and convex utility possibility set, which we assume throughout, every Pareto optimal utility vector maximizes some nonnegatively weighted sum of utilities of agents (see Mas-Colell, Whinston, and Green (1995) Proposition 16.E.2). markets imply utilitarian moral algebra, it has to be that pareto efficiency + money lead to utilitarian maximization. discussion on pareto. this is ideology</p>
+
+    <h3>Methodological Ideology</h3>
+
+    <p><b>endogenous preferences collapse welfare neutrality.</b> we know from the fact of donna and sanchez espin that liquidity constraints can make markets fail when people prices do not reflect willingness to pay.. stiglitz greenwald also shows information makes markets incomplete. but their solution is to ask for regulation INSIDE the system insofar as an alternative to markets like planning, this is also perfect in theory like market and is fair like markets and so on. but like markets it fails bc of all these things. SO both markets and planning fail, INSIDE OF THIS CONSEQUENTIALIST system. but there are other ways of imagining models of the economu, behavioral, viabilioty theory, etc. so that + all this time we have assumed exogeneous preferences. if preferences are endogeneous, then the utility we observe is produced by social structure. so when SWF or market outcome maximizes, it is giving weight to preferences that were produced by structure, and by transitivity gives weight to structure, thus moral algebra is already aligned with existing system, which makes method ideological  we  treat markets as allocative mechanisms rather than historical power formations. no space for alternative possibilities. model is undermined normatvely by ontology (jack). </p>
+
+    <h3>Discussion</h3>
+
+        <p>I want to ask three contentious questions that hopefully do not come off as too strange.</p>
+
+        <p>Firstly: in reading the debates between the minimax decision rule of Rawls and Harsanyi's axiomatic postulation of the Bayesian rational and Pareto optimal rule-utilitarian theory of morality, i.e expected-utility maximization, it became increasingly obvious to me that they were running in circles around consequential ontology. I personally believe that moral wrongness occurs when exclusionary relations are built on ontological non-categories built from the exterior. This moral theory is relational conditional on social structure and assumes categories are not symbolic. It ought to be that this is incompatible with morality being defined as rules of individuals aggregating preference orderings over outcomes. And yet I am here ay Columbia working with you and within the mainstream, and that is because I do think that this model of <i>as if</i> maximization is very powerful representation. But I guess this is my fundamental concern: are these artifications not tautological of the current social order and mode of production? Are we not eroding the mountains ourselves by mapping them as such?  Might this be a reason for why many academic economists do not seem to care about inequality and see themselves as neutral in the policy process?   </p>
+        <p>Secondly: I wanted to ask about the profit incentive to innovate. The incentive to me is exactly that, to innovate for profit, and thus not always necessarily always in the benefit of society i.e. Palantir, Purdue Pharma. You <a id="cite-2" class="cited" href="https://competitionandappropriation.econ.ucla.edu/wp-content/uploads/sites/95/2018/06/Stiglitz1993_Market_Socialism_and_Neoclassical_Economics.pdf">(Stiglitz, 1993)</a> described the Lange-Lerner-Taylor characterization of market socialism as <i>simply ignoring the role of innovation in the economy.</i> My question is, in systems that decommodify information, are there institutional substitutes that generate sustained innovation? </p>
+        <p>This ties in nicely to my last question which is perhaps my most outrageous. It is not entirely intuitive to me that under asymmetric information allocations under a command economy and monopolistic competion have dissimilar social welfare. What assumptions would a model like this require for the central planner to have at least as good welfare as this distorted market? Are there any? The relevance of posing this question to me is the following. I believe that the function of conspicuous commodities is semiotic: sign-value that signifies social status <a id="cite-1" class="cited" href="https://www.sciencedirect.com/science/article/abs/pii/S0047272797000169">(Corneo and Jeanne, 1997)</a>. This notion of higher quality is a big deterrent for people to leave regimes like Venezuela, Cuba, etc: access to higher quality commodities and luxury goods. To me, this is the world of the hyperreal, and in the upcoming developments of the simulacrum it is not too hard to imagine a virtual replication of reality. I know this sounds very very wacky but if this were to pass, what will the mode of production look like? </p>
+
+        <p>So I straight up read the first section uninterrupted, which might have not been the most sensible option as it is dense in content. Joe's response is summarized to the best of my ability as follows.</p>
+
+        <p>“Broadly: Equilibrium theories stat. world evolutionary biology. Virology. No eq to virus. We can predict but not the same as physics. One aspect: humans. Preferences. u’s are endogenous. Ppl care. Economic system affects sympathy, empathy, etc. Catastrophic society. Moral POV. rel w.r.t. Smith’s formulation. High level of imprecision. risk avers or not behind veil of ignorance? Harsanyi also has imprecisions ‘Ppl don’t know outcome. Ruling out unethical positions. Unknownness in the foreepistle. Cant know this. Common knowledge. Information hardware is incomplete. We can really deal with infinities. Inference on future will be different. Can’t let ppl starve. Morality is unacceptable. Arrow says no ordering. Decisions get rid of things that are bad. Some randomness in that remains. Capitalism creates individuals that destroy the capts system as they see it. System is internally inconsistent. Allow distrust. Frankenstein breaks all rules and destroys competitive equilibrium. Lack of empathy is immoral.”</p>
+
+        <h3>Bibliography</h3>
+        <div class="biblio">
+            <p><a class="au" href="#cite-1">Corneo, G., &amp; Jeanne, O.</a> (1997). <a class="ti" href="https://www.sciencedirect.com/science/article/abs/pii/S0047272797000169"><i>Conspicuous consumption, snobbism and conformism</i></a>. Journal of Public Economics, 66(1), 55–71.</p>
+            <p><a class="au" href="#cite-2">Stiglitz, J. E.</a> (1993). <a class="ti" href="https://competitionandappropriation.econ.ucla.edu/wp-content/uploads/sites/95/2018/06/Stiglitz1993_Market_Socialism_and_Neoclassical_Economics.pdf"><i>Market socialism and neoclassical economics</i></a>. Oxford University Press.</p>
+        </div>
+      </div>
+    </main>
+    <script async src="https://www.tiktok.com/embed.js"></script>
+</body>
+
+</html>

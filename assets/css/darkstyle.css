@@ -471,3 +471,87 @@ span.date {
     width: 100%;
   }
 }
+
+/* Essay pages (writing/<slug>-en.html, writing/<slug>-es.html) */
+::selection {
+  background: var(--accent-primary);
+  color: #fff;
+}
+
+#progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 2px;
+  width: 0;
+  background: var(--accent-primary);
+  z-index: 10;
+}
+
+.container p.meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+  text-align: left;
+  color: var(--date-color);
+  font-size: .95rem;
+  margin: -.4rem 0 1.4rem 0;
+}
+
+.meta .sep {
+  margin: 0 .5em;
+  opacity: .55;
+}
+
+.langs a {
+  color: var(--date-color);
+}
+
+.langs a:hover {
+  color: var(--accent-secondary);
+}
+
+.langs .on {
+  color: var(--accent-primary);
+}
+
+.notes {
+  margin-top: 2.5rem;
+  font-size: .9rem;
+}
+
+.biblio p {
+  margin: .3rem 0;
+  font-size: .9rem;
+  line-height: 1.4;
+  text-align: left;
+}
+
+.biblio .au {
+  color: var(--accent-primary);
+}
+
+.biblio a.au:hover {
+  color: var(--accent-secondary);
+}
+
+.biblio a.ti {
+  color: inherit;
+}
+
+.biblio a.ti:hover {
+  color: var(--accent-primary);
+}
+
+.container .plate-label .fig-n {
+  color: var(--accent-primary);
+}
+
+.cited {
+  transition: background-color .6s ease;
+}
+
+.cited.flash {
+  background: rgba(255, 107, 53, .25);
+}

@@ -12,6 +12,22 @@
   window.addEventListener('resize', update);
   update();
 
+  // Word count: the essay text only, without title, date line, captions, note markers, maths, notes or bibliography.
+  var wc = document.querySelector('.meta .wc');
+  var box = document.querySelector('.container');
+  if (wc && box) {
+    var c = box.cloneNode(true);
+    var drop = c.querySelectorAll('h2, .meta, .notes, .footnotes, .biblio, .plate-label, .footnote-ref, mjx-container, script, style');
+    for (var i = 0; i < drop.length; i++) {
+      var prev = drop[i].previousElementSibling;
+      if (drop[i].classList.contains('biblio') && prev && prev.tagName === 'H3') prev.remove();
+      drop[i].remove();
+    }
+    var text = c.textContent.replace(/\$\$[\s\S]*?\$\$|\$[^$]*\$|\\\[[\s\S]*?\\\]|\\\([\s\S]*?\\\)/g, ' ');
+    var n = (text.match(/[\p{L}\p{N}]+/gu) || []).length;
+    wc.innerHTML = '<span class="sep">·</span>' + n + ' ' + (wc.getAttribute('data-label') || '');
+  }
+
   document.addEventListener('click', function(e) {
     var a = e.target.closest('.biblio a.au');
     if (!a) return;

@@ -555,3 +555,6 @@ span.date {
 .cited.flash {
   background: rgba(255, 107, 53, .25);
 }
+.notes a.footnote-number{text-decoration:none}
+.notes a.footnote-number:hover{color:var(--accent-secondary)}
+.footnote-ref{transition:background-color .6s ease} .footnote-ref.flash{background:rgba(255,107,53,.25)}

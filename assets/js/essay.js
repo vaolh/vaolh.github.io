@@ -29,7 +29,7 @@
   }
 
   document.addEventListener('click', function(e) {
-    var a = e.target.closest('.biblio a.au, a.cited[href^="#"]');
+    var a = e.target.closest('.biblio a.au, a.cited[href^="#"], .notes a.footnote-number');
     if (!a) return;
     var t = document.getElementById(a.getAttribute('href').slice(1));
     if (!t) return;

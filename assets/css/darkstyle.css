@@ -438,7 +438,8 @@ span.date {
 }
 
 /* Video: the label keeps each line whole and the video takes the rest */
-.plate video {
+.plate video,
+.plate-fit img {
   flex: 1 1 0;
   min-width: 0;
   width: 100%;
@@ -446,7 +447,8 @@ span.date {
   display: block;
 }
 
-.plate-video .plate-label {
+.plate-video .plate-label,
+.plate-fit .plate-label {
   flex: none;
   white-space: nowrap;
 }
@@ -457,7 +459,8 @@ span.date {
     flex: none;
   }
 
-  .plate-video .plate-label {
+  .plate-video .plate-label,
+  .plate-fit .plate-label {
     white-space: normal;
   }
 
